@@ -1,0 +1,11 @@
+{
+  "policy": {"critical": 7, "high": 30, "medium": 90, "low": 180},
+  "findings": [
+    {"id": "V-001", "severity": "critical", "discovered": "2026-12-10", "status": "open", "resource": "i-0a1b2c3d"},
+    {"id": "V-002", "severity": "critical", "discovered": "2026-11-20", "status": "open", "resource": "rds/orders"},
+    {"id": "V-003", "severity": "high", "discovered": "2026-11-01", "status": "accepted", "accepted": true, "accepted_until": "2027-02-01", "resource": "s3/logs"},
+    {"id": "V-004", "severity": "high", "discovered": "2026-09-15", "status": "accepted", "accepted": true, "accepted_until": "2026-11-30", "resource": "lambda/worker"},
+    {"id": "V-005", "severity": "medium", "discovered": "2026-10-01", "status": "fixed", "closed": "2026-12-15", "resource": "sg-0123"},
+    {"id": "V-006", "severity": "informational", "discovered": "2026-12-18", "status": "open", "resource": "bucket/static"}
+  ]
+}
